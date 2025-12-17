@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fefce8;
+  --fg: #020617;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  background: radial-gradient(circle at 0 0, #fde68a 0, #fefce8 40%, #f97316 100%);
+  color: var(--fg);
+}
+
+.glass-panel {
+  border-radius: theme(borderRadius.neo, 0.75rem);
+  background-color: #fef9c3;
+  border: 2px solid #0f172a;
+  box-shadow: 6px 6px 0 #0f172a;
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #0f172a, #f97316);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+button {
+  font-family: inherit;
+}
